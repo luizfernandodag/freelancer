@@ -1,0 +1,9 @@
+[project]
+name = "freelancer-ai-autopilot"
+version = "0.1.0"
+description = "Freelancer AI Autopilot"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,13 @@
+ docker compose up -d db redis
+ uvicorn app.main:app --reload
+
+{
+  "email": "luiz@test.com",
+  "password": "123456"
+}
+
+
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhNGY0N2YxMy1iYmFmLTRkYjEtOGUwYy0wM2ZjYWUwOTMwOTEiLCJleHAiOjE3NzQ2NTAyNjJ9.okoomG4qVPrhhJcDGD1kUL8AaLVG-eE7AP3KjSiU36k",
+  "token_type": "bearer"
+}
